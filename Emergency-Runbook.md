@@ -1,4 +1,4 @@
-# Emergency Runbook
+# Emergency Runbook -- developer.newrelic.com
 
 This site is hosted on [AWS Amplify](https://aws.amazon.com/amplify/) and is maintained and supported by New Relic's Developer Eexperience team. If you have any questions or comments, please reach out to [email goes here].
 
@@ -16,7 +16,8 @@ Steps to redeploy in Amplify:
 2. Select the `developer-website` app. Under `Frontend environments`, select `master`.
 3. Click the `View build history` button to see all the previous builds that have run.
 4. Find the appropriate build to roll back to. Click `Build #xxx` to select that build.
-5. Notify The Developer Experience Team and the @hero in #help-dex-experience of the rollback so we can address the underlying issue.
+5. Click `Redeploy this version`. Validate once the deploy is finished.
+6. Notify The Developer Experience Team and the @hero in #help-dex-experience of the rollback so we can address the underlying issue.
 
 ## Environments
 
