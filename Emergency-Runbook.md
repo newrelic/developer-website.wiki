@@ -49,7 +49,18 @@ Should you want New Relic Browser instrumentation while developing locally, you 
 
 ## Architecture
 
-TO DO
+The site is built using the following technology:
+
+* [GatsbyJS](https://www.gatsbyjs.org/) + [React](https://reactjs.org/)
+* [MDX](https://mdxjs.com/)
+* [SCSS](https://sass-lang.com/)
+* [Amplify](https://aws.amazon.com/amplify)
+
+In addition, the site uses the following tracking tools:
+
+* [New Relic Browser Agent](https://docs.newrelic.com/docs/browser/new-relic-browser/getting-started/introduction-new-relic-browser)
+* [Google Tag Manager](https://tagmanager.google.com/)
+* [Google Search Console](https://search.google.com/search-console/about)
 
 ## Common Issues
 
