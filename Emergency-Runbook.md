@@ -1,6 +1,6 @@
 # Emergency Runbook -- developer.newrelic.com
 
-This site is hosted on [AWS Amplify](https://aws.amazon.com/amplify/) and is maintained and supported by New Relic's Developer Eexperience team. If you have any questions or comments, please reach out to [email goes here].
+This site is hosted on [AWS Amplify](https://aws.amazon.com/amplify/) and is maintained and supported by New Relic's Developer Experience team. If you have any questions or comments, please reach out to [devexperience@newrelic.com](mailto:devexperience@newrelic.com).
 
 ## Alerts
 
