@@ -17,7 +17,7 @@ Use the Amplify Console UI to select a previous build and redeploy that build.
 Steps to redeploy in Amplify:
 
 1. Log into the Amplify Console via nr-prod okta.
-2. Select the `developer-website` app. Under `Frontend environments`, select `master`.
+2. Select the `developer-website` app. Under `Frontend environments`, select `main`.
 3. Click the `View build history` button to see all the previous builds that have run.
 4. Find the appropriate build to roll back to. Click `Build #xxx` to select that build.
 5. Click `Redeploy this version`. Validate once the deploy is finished.
@@ -29,7 +29,7 @@ This project supports three environments, local development, staging (a.k.a. dev
 
 ### Production
 
-Corresponds to the [`master`](https://github.com/newrelic/developer-website/tree/master) branch
+Corresponds to the [`main`](https://github.com/newrelic/developer-website/tree/main) branch
 
 New Relic Domains: [https://developer.newrelic.com](https://developer.newrelic.com)
 
@@ -37,7 +37,7 @@ New Relic Domains: [https://developer.newrelic.com](https://developer.newrelic.c
  
 ### Staging (Development)
 
-Amplify Domain: [https://master.dlyi50rq9kt6c.amplifyapp.com/](https://master.dlyi50rq9kt6c.amplifyapp.com/)
+Amplify Domain: [https://main.dlyi50rq9kt6c.amplifyapp.com/](https://main.dlyi50rq9kt6c.amplifyapp.com/)
 
 [New Relic Browser monitoring](https://staging-one.newrelic.com/launcher/nr1-core.explorer?launcher=eyJhY2NvdW50SWQiOjEsInRpbWVSYW5nZSI6eyJiZWdpbl90aW1lIjpudWxsLCJlbmRfdGltZSI6bnVsbCwiZHVyYXRpb24iOjE4MDAwMDB9LCIkaXNGYWxsYmFja1RpbWVSYW5nZSI6dHJ1ZX0=&pane=eyJuZXJkbGV0SWQiOiJicm93c2VyLWVudGl0eS1wcmV2aWV3LmJyb3dzZXItYXBwbGljYXRpb24tcHJldmlldyIsImVudGl0eUlkIjoiTVRBeE56VXhNRFo4UWxKUFYxTkZVbnhCVUZCTVNVTkJWRWxQVG53eU1qSTNNelV6TVEifQ==&sidebars[0]=eyJuZXJkbGV0SWQiOiJucjEtY29yZS5hY3Rpb25zIiwiZW50aXR5SWQiOiJNVEF4TnpVeE1EWjhRbEpQVjFORlVueEJVRkJNU1VOQlZFbFBUbnd5TWpJM016VXpNUSIsInNlbGVjdGVkTmVyZGxldCI6eyJuZXJkbGV0SWQiOiJicm93c2VyLWVudGl0eS1wcmV2aWV3LmJyb3dzZXItYXBwbGljYXRpb24tcHJldmlldyJ9fQ==)
 
