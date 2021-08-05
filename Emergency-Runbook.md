@@ -1,3 +1,5 @@
+# Updated emergency runbook
+
 # Emergency Runbook -- developer.newrelic.com
 
 This site is hosted on [AWS Amplify](https://aws.amazon.com/amplify/) and is maintained and supported by New Relic's Developer Experience team. If you have any questions or comments, please reach out to [devexperience@newrelic.com](mailto:devexperience@newrelic.com).
@@ -12,16 +14,16 @@ This site is hosted on [AWS Amplify](https://aws.amazon.com/amplify/) and is mai
 
 ## Rollback a release
 
-Use the Amplify Console UI to select a previous build and redeploy that build.
+Use the Gatsby Cloud UI to select a previous build and redeploy that build.
 
-Steps to redeploy in Amplify:
+Steps to redeploy in Gatsby Cloud:
 
-1. Log into the Amplify Console via nr-prod okta.
-2. Select the `developer-website` app. Under `Frontend environments`, select `main`.
-3. Click the `View build history` button to see all the previous builds that have run.
-4. Find the appropriate build to roll back to. Click `Build #xxx` to select that build.
-5. Click `Redeploy this version`. Validate once the deploy is finished.
-6. Notify The Developer Experience Team and the @hero in #help-dex-experience of the rollback so we can address the underlying issue.
+1. Log into Gatsby Cloud with Github two-factor.
+2. Select the `developer-website` site.
+3. Click `View production history` to see all the previous builds that have run.
+4. Find the appropriate build to roll back to. Click `Publish` to deploy that build of the site.
+5. Validate once the deploy is finished.
+6. Notify The Developer Experience Team and the @hero in #help-deven-websites of the rollback so we can address the underlying issue.
 
 ## Environments
 
@@ -43,7 +45,7 @@ Amplify Domain: [https://main.dlyi50rq9kt6c.amplifyapp.com/](https://main.dlyi50
 
 ### Local Development
 
-To run, execute `npm start` from the root of this repository.
+To run, execute `yarn start` from the root of this repository.
 
 Should you want New Relic Browser instrumentation while developing locally, you will need to add an additional configuration option to `gatsby-config.js` for the `gatsby-plugin-newrelic` plugin.
 
@@ -54,7 +56,7 @@ The site is built using the following technology:
 * [GatsbyJS](https://www.gatsbyjs.org/) + [React](https://reactjs.org/)
 * [MDX](https://mdxjs.com/)
 * [SCSS](https://sass-lang.com/)
-* [Amplify](https://aws.amazon.com/amplify)
+* [Gatsby Cloud](https://www.gatsbyjs.com/products/cloud/)
 
 In addition, the site uses the following tracking tools:
 
@@ -69,6 +71,8 @@ No issues yet!
 ## Help/Support Channels
 
 * [@hero in #help-dev-experience](https://newrelic.slack.com/archives/CPE597DNY)
+
+
 
 
 
