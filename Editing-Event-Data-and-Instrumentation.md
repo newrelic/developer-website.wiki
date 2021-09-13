@@ -14,17 +14,12 @@
     - [Additional Properties](#additional-properties)
     - [Tracking Country specific sites](#tracking-country-specific-sites)
   - [Testing Locally](#testing-locally)
-  
 
 <!-- tocstop -->
 
 The event data and instrumentation approach for the Dev Site is similar to that of the [Doc Site](https://github.com/newrelic/docs-website/wiki/Event-Data--and--Instrumentation). There are several different ways to view this data
 to track site behavior and other site analytics. If you work for New Relic and have questions on how this data is used,
 where it's available in NR1 Dashboards or Amplitude or GA, please reach out the Developer Enablement help channel in Slack for assistance.
-
-
-
-
 
 ## New Relic Browser Agent Events
 
@@ -59,13 +54,16 @@ these attributes are attached to each action.
 ### Browser Instrumentation Example
 
 The `gatsby-theme-newrelic` module includes hooks that wrap the `browser.addPageAction()` api. You can see an example of how they are implemented here:
+
  - [useIntrumentedData](https://github.com/newrelic/gatsby-theme-newrelic/tree/develop/packages/gatsby-theme-newrelic#useinstrumenteddata)
  - [useInstrumentedHandler](https://github.com/newrelic/gatsby-theme-newrelic/tree/develop/packages/gatsby-theme-newrelic#useinstrumentedhandler)
 
 In the component you want to add a page action, simply import using:
-```
+
+```js
 import { useIntrumentedData, useInstrumentedHandler } from '@newrelic/gatsby-theme-newrelic';
 ```
+
 ## Tessen Events
 
 Tessen is New Relic’s JavaScript library for tracking and distributing data about events within the New Relic
@@ -77,22 +75,29 @@ to third-party and database endpoints via the Segment.io API.
 |ActionName| Action Trigger|
 |----------|---------------|
 `TDEV_DocPageView_pageView` |occurs when a dev page is viewed |
-`TDEV_ObservabilityPackSearch_observabilityPack` |occurs when a user searches for a pack |
-`TDEV_ObservabilityPackViewToggle_observabilityPack` |occurs when a user clicks on "Grid View" or "List_View" |
-`TDEV_ObservabilityPackFilter_observabilityPack` |occurs when a user clicks on a filter option |
-`TDEV_ObservabilityPackSort_observabilityPack` |occurs when a user clicks on a sort option |
-`TDEV_ObservabilityPackTabToggle_observabilityPack` |occurs when a user clicks on a tab button |
+`TDEV_QuickstartInstall_quickstart` |occurs when the install quickstart button is clicked|
+`TDEV_QuickstartSearch_quickstart` |occurs when a user searches for a quickstart |
+`TDEV_QuickstartViewToggle_quickstart` |occurs when a user clicks on "Grid View" or "List_View" |
+`TDEV_QuickstartFilter_quickstart` |occurs when a user clicks on a filter option |
+`TDEV_QuickstartSort_quickstart` |occurs when a user clicks on a sort option |
+`TDEV_QuickstartTabToggle_quickstart` |occurs when a user clicks on a tab button |
+`TDEV_QuickstartViewRepoClick_quickstart` | occurs when a user clicks on the view repo button|
+`TDEV_QuickstartBuildYourOwnQuickstartCLick` |occurs when a user clicks on build your own quickstart button|
 `TDEV_DocPageLinkClick_stitchedPathLinkClick` |occurs when a user clicks on a button deemed a "stitched path" |
 `TDEV_PositiveFeedbackClick_feedbackThumbClick` |occurs when a user clicks on a positive feedback button |
 `TDEV_NegativeFeedbackClick_feedbackThumbClick` |occurs when a user clicks on a negative feedback button |
 
 ### Tessen Instrumentation Example
+
 The `gatsby-theme-newrelic` module includes a [useTessen](https://github.com/newrelic/gatsby-theme-newrelic/tree/develop/packages/gatsby-theme-newrelic#usetessen).
 
 In the component you want to add a page action, simply import using:
+
 ```js
 import { useTessen } from '@newrelic/gatsby-theme-newrelic';
+
 ```
+
 Within your components scope:
 
 ```js
@@ -113,6 +118,7 @@ onClick={(e) => {
 #### Debugging
 
 To make sure Tessen is working correctly, you can alter the debug level either in your script or in your Browsers DevTools Console:
+
 ```bash
 > window.Tessen.debugLevel(2)
 tessen.min-1.3.0.js:202 Set debug level to 2 (verbose)
@@ -121,9 +127,8 @@ tessen.min-1.3.0.js:202 Set debug level to 2 (verbose)
 
 When you perform actions instrumented by Tessen, they should now log to the console.
 
-
-
 ## Google Analytics
+
 When a user has not agreed to cookie consent (either by selecting No or not selecting anything), Google Analytics is used to anonymously track basic analytics like page views, sessions, etc. If a user has agreed to cookie consent, Tessen data is forwarded from Segment to the same Google Analytics account.
 
 ### Event data
@@ -164,7 +169,7 @@ To track the traffic to these pages you can do the Following in GA.
 
 ## Testing Locally
 
-New Relic Browser monitoring is instrumented using the [gatsby-plugin-newrelic](https://github.com/newrelic/gatsby-plugin-newrelic). The only requirement to test Tessen and Browser instrumentation locally, is that the `GATSBY_NEWRELIC_ENV` is set to match one of the configuration options in [gatsby-config.js](https://github.com/newrelic/developer-website/blob/edec40f605d2878f6f487233f514cae7d421b53a/gatsby-config.js#L109). 
+New Relic Browser monitoring is instrumented using the [gatsby-plugin-newrelic](https://github.com/newrelic/gatsby-plugin-newrelic). The only requirement to test Tessen and Browser instrumentation locally, is that the `GATSBY_NEWRELIC_ENV` is set to match one of the configuration options in [gatsby-config.js](https://github.com/newrelic/developer-website/blob/edec40f605d2878f6f487233f514cae7d421b53a/gatsby-config.js#L109).
 
 For the dev site, you can use the following command:
 
