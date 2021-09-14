@@ -76,10 +76,9 @@ to third-party and database endpoints via the Segment.io API.
 |----------|---------------|
 `TDEV_DocPageView_pageView` |occurs when a dev page is viewed |
 `TDEV_QuickstartInstall_quickstart` |occurs when the install quickstart button is clicked|
-`TDEV_QuickstartSearch_quickstart` |occurs when a user searches for a quickstart |
-`TDEV_QuickstartViewToggle_quickstart` |occurs when a user clicks on "Grid View" or "List_View" |
+`TDEV_InstantObservability_QuickstartsCatalog` |occurs when a user searches for a quickstart |
+`TDEV_InstantObservability_quickstart` |occurs when a user clicks on "Grid View" or "List_View" |
 `TDEV_QuickstartFilter_quickstart` |occurs when a user clicks on a filter option |
-`TDEV_QuickstartSort_quickstart` |occurs when a user clicks on a sort option |
 `TDEV_QuickstartTabToggle_quickstart` |occurs when a user clicks on a tab button |
 `TDEV_QuickstartViewRepoClick_quickstart` | occurs when a user clicks on the view repo button|
 `TDEV_QuickstartBuildYourOwnQuickstartCLick` |occurs when a user clicks on build your own quickstart button|
