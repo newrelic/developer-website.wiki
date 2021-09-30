@@ -75,14 +75,14 @@ to third-party and database endpoints via the Segment.io API.
 |ActionName| Action Trigger|
 |----------|---------------|
 `TDEV_DocPageView_pageView` |occurs when a dev page is viewed |
-`TDEV_QuickstartInstall_quickstart` |occurs when the install quickstart button is clicked|
+`TDEV_QuickstartInstall_instantObservability` |occurs when the install or see installation docs quickstart button is clicked|
 `TDEV_InstantObservability_QuickstartsCatalog` |occurs when a user searches for a quickstart |
 `TDEV_InstantObservability_QuickstartViewToggle` |occurs when a user clicks on "Grid View" or "List_View" |
-`TDEV_QuickstartFilter_quickstart` |occurs when a user clicks on a filter option |
-`TDEV_QuickstartClick_quickstart` |occurs when a user clicks on a quickstart |
-`TDEV_QuickstartTabToggle_quickstart` |occurs when a user clicks on a tab button |
-`TDEV_QuickstartViewRepoClick_quickstart` | occurs when a user clicks on the view repo button|
-`TDEV_QuickstartBuildYourOwnQuickstartCLick` |occurs when a user clicks on build your own quickstart button|
+`TDEV_QuickstartCatalogSearch_instantObservability` |occurs when a user clicks on a navigation filter option |
+`TDEV_QuickstartClick_instantObservability` |occurs when a user clicks on a quickstart |
+`TDEV_QuickstartTabToggle_instantObservability` |occurs when a user clicks on a tab button |
+`TDEV_QuickstartViewRepoClick_instantObservability` | occurs when a user clicks on the view repo button|
+`TDEV_BuildYourOwnQuickstartClick_instantObservability` |occurs when a user clicks on build your own quickstart button|
 `TDEV_DocPageLinkClick_stitchedPathLinkClick` |occurs when a user clicks on a button deemed a "stitched path" |
 `TDEV_PositiveFeedbackClick_feedbackThumbClick` |occurs when a user clicks on a positive feedback button |
 `TDEV_NegativeFeedbackClick_feedbackThumbClick` |occurs when a user clicks on a negative feedback button |
