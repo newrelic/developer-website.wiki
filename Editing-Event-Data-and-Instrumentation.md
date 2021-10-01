@@ -79,6 +79,7 @@ to third-party and database endpoints via the Segment.io API.
 `TDEV_QuickstartCatalogSearch_instantObservability` |occurs when a user searches for a quickstart |
 `TDEV_QuickstartCatalogSearch_instantObservability` |occurs when a user clicks on a navigation filter option |
 `TDEV_QuickstartClick_instantObservability` |occurs when a user clicks on a quickstart |
+`TDEV_QuickstartViewToggle_instantObservability` | occurs when a user clicks on list view or grid view|
 `TDEV_QuickstartTabToggle_instantObservability` |occurs when a user clicks on a tab button |
 `TDEV_QuickstartViewRepoClick_instantObservability` | occurs when a user clicks on the view repo button|
 `TDEV_BuildYourOwnQuickstartClick_instantObservability` |occurs when a user clicks on build your own quickstart button|
