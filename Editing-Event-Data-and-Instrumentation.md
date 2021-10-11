@@ -83,6 +83,7 @@ to third-party and database endpoints via the Segment.io API.
 `TDEV_QuickstartTabToggle_instantObservability` |occurs when a user clicks on a tab button |
 `TDEV_QuickstartViewRepoClick_instantObservability` | occurs when a user clicks on the view repo button|
 `TDEV_BuildYourOwnQuickstartClick_instantObservability` |occurs when a user clicks on build your own quickstart button|
+`TDEV_GuidedInstallClick_instantObservability` |occurs when a user clicks on guided install quickstart tile| 
 `TDEV_QuickstartDetailsSignUpClick_instantObservability` |occurs when a user clicks on the sign up link on a quick start details page |
 `TDEV_QuickstartDetailsLoginClick_instantObservability` |occurs when a user clicks on the login link on a quick start details page |
 `TDEV_DocsTileClick_instantObservability` |occurs when a user clicks on the docs tile on a quickstart details page |
