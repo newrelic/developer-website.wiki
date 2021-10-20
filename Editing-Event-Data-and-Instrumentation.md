@@ -88,7 +88,6 @@ to third-party and database endpoints via the Segment.io API.
 `TDEV_QuickstartDetailsLoginClick_instantObservability` |occurs when a user clicks on the login link on a quick start details page |
 `TDEV_QuickstartDetailsCommunityClick_instantObservability` |occurs when a user clicks on the community (Explorer's Hub) link on a quickstart details page|
 `TDEV_QuickstartDetailsSupportClick_instantObservability` |occurs when a user clicks on the community (Explorer's Hub) link on a quickstart details page|
-
 `TDEV_DocsTileClick_instantObservability` |occurs when a user clicks on the docs tile on a quickstart details page |
 `TDEV_DocPageLinkClick_stitchedPathLinkClick` |occurs when a user clicks on a button deemed a "stitched path" |
 `TDEV_PositiveFeedbackClick_feedbackThumbClick` |occurs when a user clicks on a positive feedback button |
