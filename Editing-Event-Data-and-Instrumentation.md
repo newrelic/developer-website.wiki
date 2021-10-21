@@ -50,6 +50,8 @@ these attributes are attached to each action.
 |`hash_request`| occurs when a page header link that contains a `#` is clicked|
 |`externalLink_click`| occurs when a external link is clicked|
 |`cookieConsent`| occurs when user clicks `No` in cookie consent dialog |
+|`internalLink_click`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
+|`externalLink_click`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
 
 ### Browser Instrumentation Example
 
