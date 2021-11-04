@@ -42,14 +42,10 @@ these attributes are attached to each action.
 |-------|------------------|
 |`404_redirect`| occurs when a specified URL is redirected to a 404 page|
 |`swiftypeSearch_input`| occurs when a user inputs a search into the global search bar|
-|`swiftypeSearchResult_click`| occurs when a search result is clicked |
 |`createAnIssue_click`| occurs when the create issue button is clicked|
 |`editThisPage_click`| occurs when edit page button is clicked |
-|`feedback_click`| occurs when the yes / no feedback buttons are clicked|
 |`copyCodeBlock_click`| occurs when the copy code block button is clicked|
-|`hash_request`| occurs when a page header link that contains a `#` is clicked|
 |`externalLink_click`| occurs when a external link is clicked|
-|`cookieConsent`| occurs when user clicks `No` in cookie consent dialog |
 |`internalLink_click`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
 |`externalLink_click`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
 
