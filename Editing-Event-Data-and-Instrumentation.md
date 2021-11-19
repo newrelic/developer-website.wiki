@@ -2,15 +2,14 @@
 
 <!-- toc -->
 - [Dev Site Event Data & Instrumentation](#dev-site-event-data--instrumentation)
-  - [New Relic Browser Agent Events](#new-relic-browser-agent-events)
-    - [Event data](#event-data)
-    - [Action Name](#action-name)
-    - [Browser Instrumentation Example](#browser-instrumentation-example)
   - [Tessen Events](#tessen-events)
-    - [Event data](#event-data-1)
+    - [Event data](#event-data)
+      - [Theme events](#theme-events)
+      - [In-site events](#in-site-events)
     - [Tessen Instrumentation Example](#tessen-instrumentation-example)
+      - [Debugging](#debugging)
   - [Google Analytics](#google-analytics)
-    - [Event data](#event-data-2)
+    - [Event data](#event-data-1)
     - [Additional Properties](#additional-properties)
     - [Tracking Country specific sites](#tracking-country-specific-sites)
   - [Testing Locally](#testing-locally)
@@ -21,47 +20,6 @@ The event data and instrumentation approach for the Dev Site is similar to that 
 to track site behavior and other site analytics. If you work for New Relic and have questions on how this data is used,
 where it's available in NR1 Dashboards or Amplitude or GA, please reach out the Developer Enablement help channel in Slack for assistance.
 
-## New Relic Browser Agent Events
-
-This site uses [New Relic browser monitoring](https://docs.newrelic.com/docs/browser/browser-monitoring/getting-started/introduction-browser-monitoring)
-to track specific events on the site.
-
-### Event data
-
-these attributes are attached to each action.
-
-| attribute| definition     |
-|----------|----------------|
-| `path`   |the path requested for that url |
-| `title`  | title of page                |
-| `mode`   | "dark" or "light" mode of the UI    |
-
-### Action Name
-
-|ActionName |Action Trigger|
-|-------|------------------|
-|`404_redirect`| occurs when a specified URL is redirected to a 404 page|
-|`swiftypeSearch_input`| occurs when a user inputs a search into the global search bar|
-|`createAnIssue_click`| occurs when the create issue button is clicked|
-|`editThisPage_click`| occurs when edit page button is clicked |
-|`copyCodeBlock_click`| occurs when the copy code block button is clicked|
-|`externalLink_click`| occurs when a external link is clicked|
-|`internalLink_click`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
-|`externalLink_click`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
-
-### Browser Instrumentation Example
-
-The `gatsby-theme-newrelic` module includes hooks that wrap the `browser.addPageAction()` api. You can see an example of how they are implemented here:
-
- - [useIntrumentedData](https://github.com/newrelic/gatsby-theme-newrelic/tree/develop/packages/gatsby-theme-newrelic#useinstrumenteddata)
- - [useInstrumentedHandler](https://github.com/newrelic/gatsby-theme-newrelic/tree/develop/packages/gatsby-theme-newrelic#useinstrumentedhandler)
-
-In the component you want to add a page action, simply import using:
-
-```js
-import { useIntrumentedData, useInstrumentedHandler } from '@newrelic/gatsby-theme-newrelic';
-```
-
 ## Tessen Events
 
 Tessen is New Relic’s JavaScript library for tracking and distributing data about events within the New Relic
@@ -69,6 +27,24 @@ One platform and external sites (such as [newrelic.com](https://newrelic.com/) o
 to third-party and database endpoints via the Segment.io API.
 
 ### Event data
+
+#### Theme events
+
+The following events come from the theme, and are not specific to this site:
+
+|ActionName |Action Trigger|
+|-------|------------------|
+|`TDEV_ErrorPage_error404`| occurs when a specified URL is redirected to a 404 page|
+|`TDEV_GlobalSearch_swiftypeSearchInput`| occurs when a user inputs a search into the global search bar|
+|`TDEV_CreateIssue_createAnIssueClick`| occurs when the create issue button is clicked|
+|`TDEV_EditPage_editThisPageClick`| occurs when edit page button is clicked |
+|`TDEV_CodeBlock_copyCodeBlockClick`| occurs when the copy code block button is clicked|
+|`TDEV_LinkClick_InternalLinkClick`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
+|`TDEV_LinkClick_ExternalLinkClick`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
+
+#### In-site events
+
+The following events are specific to the developer site:
 
 |ActionName| Action Trigger|
 |----------|---------------|
@@ -81,7 +57,7 @@ to third-party and database endpoints via the Segment.io API.
 `TDEV_QuickstartTabToggle_instantObservability` |occurs when a user clicks on a tab button |
 `TDEV_QuickstartViewRepoClick_instantObservability` | occurs when a user clicks on the view repo button|
 `TDEV_BuildYourOwnQuickstartClick_instantObservability` |occurs when a user clicks on build your own quickstart button|
-`TDEV_GuidedInstallClick_instantObservability` |occurs when a user clicks on guided install quickstart tile| 
+`TDEV_GuidedInstallClick_instantObservability` |occurs when a user clicks on guided install quickstart tile|
 `TDEV_QuickstartDetailsSignUpClick_instantObservability` |occurs when a user clicks on the sign up link on a quick start details page |
 `TDEV_QuickstartDetailsLoginClick_instantObservability` |occurs when a user clicks on the login link on a quick start details page |
 `TDEV_QuickstartDetailsCommunityClick_instantObservability` |occurs when a user clicks on the community (Explorer's Hub) link on a quickstart details page|
@@ -173,7 +149,7 @@ To track the traffic to these pages you can do the Following in GA.
 
 ## Testing Locally
 
-New Relic Browser monitoring is instrumented using the [gatsby-plugin-newrelic](https://github.com/newrelic/gatsby-plugin-newrelic). The only requirement to test Tessen and Browser instrumentation locally, is that the `GATSBY_NEWRELIC_ENV` is set to match one of the configuration options in [gatsby-config.js](https://github.com/newrelic/developer-website/blob/edec40f605d2878f6f487233f514cae7d421b53a/gatsby-config.js#L109).
+New Relic Browser monitoring is instrumented using the [gatsby-plugin-newrelic](https://github.com/newrelic/gatsby-plugin-newrelic). The only requirement to test Tessen is that the `GATSBY_NEWRELIC_ENV` is set to match one of the configuration options in [gatsby-config.js](https://github.com/newrelic/developer-website/blob/edec40f605d2878f6f487233f514cae7d421b53a/gatsby-config.js#L109).
 
 For the dev site, you can use the following command:
 
