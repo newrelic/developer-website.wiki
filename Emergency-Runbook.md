@@ -4,7 +4,7 @@ This site is hosted on [AWS Amplify](https://aws.amazon.com/amplify/) and is mai
 
 ## Alerts
 
-[Alerts](https://staging-one.newrelic.com/launcher/nrai.launcher?launcher=eyJhY2NvdW50SWQiOjEwMTc1MTA2fQ==&pane=eyJuZXJkbGV0SWQiOiJhbGVydGluZy11aS1jbGFzc2ljLnBvbGljaWVzIiwibmF2IjoiUG9saWNpZXMiLCJwb2xpY3lJZCI6IjYwMDA5In0=&sidebars[0]=eyJuZXJkbGV0SWQiOiJucmFpLm5hdmlnYXRpb24tYmFyIiwibmF2IjoiUG9saWNpZXMifQ==)
+[Alerts](https://staging.onenr.io/0JBQrm2p8jZ)
 
 ## Dashboards
 
