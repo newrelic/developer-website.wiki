@@ -49,20 +49,6 @@ The following events are specific to the developer site:
 |ActionName| Action Trigger|
 |----------|---------------|
 `TDEV_DocPageView_pageView` |occurs when a dev page is viewed |
-`TDEV_QuickstartInstall_instantObservability` |occurs when the install or see installation docs quickstart button is clicked|
-`TDEV_QuickstartCatalogSearch_instantObservability` |occurs when a user searches for a quickstart |
-`TDEV_QuickstartCatalogSearch_instantObservability` |occurs when a user clicks on a navigation filter option |
-`TDEV_QuickstartClick_instantObservability` |occurs when a user clicks on a quickstart |
-`TDEV_QuickstartViewToggle_instantObservability` | occurs when a user clicks on list view or grid view|
-`TDEV_QuickstartTabToggle_instantObservability` |occurs when a user clicks on a tab button |
-`TDEV_QuickstartViewRepoClick_instantObservability` | occurs when a user clicks on the view repo button|
-`TDEV_BuildYourOwnQuickstartClick_instantObservability` |occurs when a user clicks on build your own quickstart button|
-`TDEV_GuidedInstallClick_instantObservability` |occurs when a user clicks on guided install quickstart tile|
-`TDEV_QuickstartDetailsSignUpClick_instantObservability` |occurs when a user clicks on the sign up link on a quick start details page |
-`TDEV_QuickstartDetailsLoginClick_instantObservability` |occurs when a user clicks on the login link on a quick start details page |
-`TDEV_QuickstartDetailsCommunityClick_instantObservability` |occurs when a user clicks on the community (Explorer's Hub) link on a quickstart details page|
-`TDEV_QuickstartDetailsSupportClick_instantObservability` |occurs when a user clicks on the community (Explorer's Hub) link on a quickstart details page|
-`TDEV_DocsTileClick_instantObservability` |occurs when a user clicks on the docs tile on a quickstart details page |
 `TDEV_DocPageLinkClick_stitchedPathLinkClick` |occurs when a user clicks on a button deemed a "stitched path" |
 `TDEV_PositiveFeedbackClick_feedbackThumbClick` |occurs when a user clicks on a positive feedback button |
 `TDEV_NegativeFeedbackClick_feedbackThumbClick` |occurs when a user clicks on a negative feedback button |
